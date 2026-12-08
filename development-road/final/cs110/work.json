@@ -5,6 +5,7 @@
   "name": "Paulina Ramirez",
   "work": {
     "project": "A story worth playing",
+    "projectDescription": "I will build Space Explorer, a simple educational application for students and people interested in learning about the solar system. Its purpose is to teach users about the eight planets through interactive activities, short quizzes, and immediate feedback that helps them understand what they got right or wrong. The smallest working result will allow users to explore basic planet information, answer questions about what they learned, and receive feedback on their answers.",
     "path": "learning",
     "selected": [
       "save",
