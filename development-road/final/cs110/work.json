@@ -4,16 +4,16 @@
   "course": "CS110",
   "name": "Paulina Ramirez",
   "work": {
-    "project": "A story worth playing",
+    "project": "Space Explorer",
     "projectDescription": "I will build Space Explorer, a simple educational application for students and people interested in learning about the solar system. Its purpose is to teach users about the eight planets through interactive activities, short quizzes, and immediate feedback that helps them understand what they got right or wrong. The smallest working result will allow users to explore basic planet information, answer questions about what they learned, and receive feedback on their answers.",
     "path": "learning",
     "selected": [
       "save",
+      "settings",
       "inventory",
+      "search",
       "access",
-      "dialogue",
-      "branch",
-      "settings"
+      "dialogue"
     ],
     "engine": "Unity / C#",
     "environmentTest": true,
@@ -138,10 +138,22 @@
         "evidence": "Save meaningful state; close and reopen the program; demonstrate correct restoration and invalid-file handling."
       },
       {
+        "id": "settings",
+        "code": "R04",
+        "title": "Settings that persist",
+        "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
+      },
+      {
         "id": "inventory",
         "code": "R05",
         "title": "Inventory or structured collection",
         "evidence": "Add, remove and inspect structured items. Test limits and invalid actions."
+      },
+      {
+        "id": "search",
+        "code": "R07",
+        "title": "Search, sort and filter",
+        "evidence": "Demonstrate useful search/filter combinations and empty/error states over a real collection."
       },
       {
         "id": "access",
@@ -154,18 +166,6 @@
         "code": "R06",
         "title": "Reusable dialogue or interaction system",
         "evidence": "Use data-driven interactions in more than one situation; show how new content can be added."
-      },
-      {
-        "id": "branch",
-        "code": "R03",
-        "title": "Branching story or mission state",
-        "evidence": "Demonstrate at least two meaningful outcomes, their conditions and a state-transition test."
-      },
-      {
-        "id": "settings",
-        "code": "R04",
-        "title": "Settings that persist",
-        "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
       }
     ],
     "tasks": [],
@@ -191,9 +191,9 @@
     ]
   },
   "team": {
-    "name": "A story worth playing",
+    "name": "Space Explorer",
     "mode": "solo",
-    "project": "A story worth playing",
+    "project": "Space Explorer",
     "projectRepo": "",
     "members": [
       {
