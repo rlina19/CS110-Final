@@ -12,7 +12,8 @@
       "settings",
       "inventory",
       "search",
-      "dialogue"
+      "dialogue",
+      "external"
     ],
     "engine": "Unity / C#",
     "environmentTest": true,
@@ -20,7 +21,7 @@
     "ai": "Chat GPT",
     "aiVerify": "Inspect code and files by testing it",
     "notes": "I know how to use Visual Studio, Ive used Unity, I've used C#",
-    "plan": "Setting: A remote town surrounded by forests\n\nStory: A mysterious blizzard affects the town, causing unusual environmental contamination and strange creatures to appear.\n\nObjective: Explore the affected region, solve puzzles to progress\n\nGameplay: Players can walk, sprint, interact with objects, open and close their inventory, and equip useful gear.\n\nProgression: Each stage contains clues, and puzzles that must be completed to access the next area.\n\nInventory: Players collect useful items, equipment, and clues throughout their exploration.\n\nReasoning: These decisions create a connected gameplay experience where exploration, puzzles, and story progression work together.",
+    "plan": "I chose the Learning Tool project type and a space theme because the solar system is an approachable concept to teach through interaction and feedback. I will use a planet collection, short educational lessons, and multiple-choice quizzes.",
     "availability": "",
     "service": "",
     "supportMode": "closed",
@@ -111,8 +112,8 @@
     "huddle": {
       "stage": 2,
       "returned": true,
-      "goal": "Create a playable exploration and puzzle game set in a remote town affected by a mysterious blizzard. The player will explore different areas, interact with the environment, collect items, solve puzzles.  The smallest playable result will include one starting town area, basic player movement, interactive objects, an inventory, and at least one puzzle.",
-      "personal": "I understand that the goal is to create an exploration-based game with puzzle solving mechanics. I will develop the game's story, plan the regions and puzzles, implement gameplay features, and test that the interactions and progression work correctly.\n\nI will also ensure that the inventory, settings, save/load system, and interface function as intended and meet the project requirements.",
+      "goal": "A working 2D educational application where users can learn about the eight planets, explore planet information, answer interactive questions, and receive immediate feedback explaining their answers.",
+      "personal": "I understand that the project will teach users about the solar system through a connected learning process: presenting information, allowing users to answer questions, and providing feedback to reinforce what they learned. I will contribute by designing the interface, creating the planet information and quiz questions, programming the interactions in C#, and implementing features such as saved progress and planet searching.",
       "questions": ""
     },
     "evidence": {},
@@ -159,9 +160,27 @@
         "code": "R06",
         "title": "Reusable dialogue or interaction system",
         "evidence": "Use data-driven interactions in more than one situation; show how new content can be added."
+      },
+      {
+        "id": "external",
+        "code": "R13",
+        "title": "External playtest and revision",
+        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
       }
     ],
-    "tasks": [],
+    "tasks": [
+      {
+        "id": "35d520e6-f766-4a9b-af61-df2c1172a164",
+        "title": "Build main menu and navigation. All buttons open the correct screens",
+        "owner": "Paulina Ramirez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "",
+        "nodeId": "",
+        "dependsOn": []
+      }
+    ],
     "dailyNotes": [
       {
         "date": "2026-11-17",
