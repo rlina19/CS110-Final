@@ -254,18 +254,51 @@
         "result": "",
         "description": "User preferences remain saved after restarting.",
         "nodeId": "",
-        "dependsOn": []
+        "dependsOn": [
+          "35d520e6-f766-4a9b-af61-df2c1172a164",
+          "6e84dca9-5270-41a6-89fb-c33173416eca",
+          "817aa562-cc10-4cf6-9a73-82e72094e85a",
+          "69bc6f35-6177-469b-9ac5-68c8b7d73722"
+        ]
       },
       {
         "id": "a1ceed6b-1e7d-46fc-a645-d3fda1dd3528",
-        "title": "",
+        "title": "Improve accessibility.",
         "owner": "Paulina Ramirez",
         "due": "",
         "done": false,
         "result": "",
-        "description": "",
+        "description": "Keyboard navigation, readable text, and clear feedback work correctly.",
         "nodeId": "",
-        "dependsOn": []
+        "dependsOn": [
+          "e3e4e984-583f-4f0f-8002-407c4150940a",
+          "69bc6f35-6177-469b-9ac5-68c8b7d73722",
+          "817aa562-cc10-4cf6-9a73-82e72094e85a",
+          "14cdc83d-a92f-40da-bfb1-de548ca97708",
+          "6e84dca9-5270-41a6-89fb-c33173416eca",
+          "a170d131-90f0-4f79-9c0f-7910039981df",
+          "35d520e6-f766-4a9b-af61-df2c1172a164"
+        ]
+      },
+      {
+        "id": "c017382d-e324-4280-a4dc-c8f90b8be788",
+        "title": "Prepare final build and submission.",
+        "owner": "Paulina Ramirez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "Final project and required evidence are ready.",
+        "nodeId": "",
+        "dependsOn": [
+          "35d520e6-f766-4a9b-af61-df2c1172a164",
+          "a170d131-90f0-4f79-9c0f-7910039981df",
+          "6e84dca9-5270-41a6-89fb-c33173416eca",
+          "14cdc83d-a92f-40da-bfb1-de548ca97708",
+          "69bc6f35-6177-469b-9ac5-68c8b7d73722",
+          "817aa562-cc10-4cf6-9a73-82e72094e85a",
+          "e3e4e984-583f-4f0f-8002-407c4150940a",
+          "a1ceed6b-1e7d-46fc-a645-d3fda1dd3528"
+        ]
       }
     ],
     "dailyNotes": [
