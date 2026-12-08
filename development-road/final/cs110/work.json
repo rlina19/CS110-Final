@@ -171,7 +171,94 @@
     "tasks": [
       {
         "id": "35d520e6-f766-4a9b-af61-df2c1172a164",
-        "title": "Build main menu and navigation. All buttons open the correct screens",
+        "title": "Build main menu and navigation.",
+        "owner": "Paulina Ramirez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "Users can open the planet library, lessons, quiz, and settings.",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "a170d131-90f0-4f79-9c0f-7910039981df",
+        "title": "Create planet collection.Create planet collection",
+        "owner": "Paulina Ramirez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "Create planet collection. Users can view and select planets and read their basic facts.",
+        "nodeId": "",
+        "dependsOn": [
+          "35d520e6-f766-4a9b-af61-df2c1172a164"
+        ]
+      },
+      {
+        "id": "6e84dca9-5270-41a6-89fb-c33173416eca",
+        "title": "Build interactive lessons and quiz feedback.",
+        "owner": "Paulina Ramirez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "Users answer questions and receive explanations for correct and incorrect answers.",
+        "nodeId": "",
+        "dependsOn": [
+          "a170d131-90f0-4f79-9c0f-7910039981df",
+          "35d520e6-f766-4a9b-af61-df2c1172a164"
+        ]
+      },
+      {
+        "id": "14cdc83d-a92f-40da-bfb1-de548ca97708",
+        "title": "Add branching learning outcomes.",
+        "owner": "Paulina Ramirez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "Passing and not passing a quiz produce different outcomes.",
+        "nodeId": "",
+        "dependsOn": [
+          "6e84dca9-5270-41a6-89fb-c33173416eca"
+        ]
+      },
+      {
+        "id": "817aa562-cc10-4cf6-9a73-82e72094e85a",
+        "title": "Implement save and restore",
+        "owner": "Paulina Ramirez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "Quiz scores and discovered planets remain saved after reopening.",
+        "nodeId": "",
+        "dependsOn": [
+          "14cdc83d-a92f-40da-bfb1-de548ca97708",
+          "6e84dca9-5270-41a6-89fb-c33173416eca"
+        ]
+      },
+      {
+        "id": "69bc6f35-6177-469b-9ac5-68c8b7d73722",
+        "title": "Add search and filtering.",
+        "owner": "Paulina Ramirez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "Users can search planets and filter by planet type.",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "e3e4e984-583f-4f0f-8002-407c4150940a",
+        "title": "Add settings",
+        "owner": "Paulina Ramirez",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "User preferences remain saved after restarting.",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "a1ceed6b-1e7d-46fc-a645-d3fda1dd3528",
+        "title": "",
         "owner": "Paulina Ramirez",
         "due": "",
         "done": false,
