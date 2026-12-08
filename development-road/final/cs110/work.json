@@ -12,7 +12,6 @@
       "settings",
       "inventory",
       "search",
-      "access",
       "dialogue"
     ],
     "engine": "Unity / C#",
@@ -154,12 +153,6 @@
         "code": "R07",
         "title": "Search, sort and filter",
         "evidence": "Demonstrate useful search/filter combinations and empty/error states over a real collection."
-      },
-      {
-        "id": "access",
-        "code": "R08",
-        "title": "Accessible controls and interface",
-        "evidence": "Demonstrate keyboard access, readable contrast, clear feedback and one user-tested accessibility improvement."
       },
       {
         "id": "dialogue",
