@@ -201,8 +201,8 @@
     "huddle": {
       "stage": 2,
       "returned": true,
-      "goal": "A working 2D educational application where users can learn about the eight planets, explore planet information, answer interactive questions, and receive immediate feedback explaining their answers.",
-      "personal": "I understand that the project will teach users about the solar system through a connected learning process: presenting information, allowing users to answer questions, and providing feedback to reinforce what they learned. I will contribute by designing the interface, creating the planet information and quiz questions, programming the interactions in C#, and implementing features such as saved progress and planet searching.",
+      "goal": "Pilot Cat",
+      "personal": "",
       "questions": ""
     },
     "evidence": {},
