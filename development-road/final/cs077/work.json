@@ -1,0 +1,741 @@
+{
+  "schema": "final-road-work-v1",
+  "payloadVersion": 2,
+  "course": "CS077",
+  "name": "Paulina Ramirez",
+  "work": {
+    "project": "Gaterollers",
+    "path": "arcade",
+    "selected": [
+      "save",
+      "release",
+      "tshirt",
+      "project-mark",
+      "ai-promo",
+      "quick-card",
+      "external",
+      "modular",
+      "tests",
+      "sales",
+      "branch",
+      "settings",
+      "inventory"
+    ],
+    "engine": "Unity / C#",
+    "environmentTest": true,
+    "gitEvidence": "Created a file and opened it. Opened the file which is currently empty.",
+    "ai": "Chat GPT",
+    "aiVerify": "Inspect code and files by testing it",
+    "notes": "I know how to use Visual Studio, Ive used Unity, I've used C#",
+    "plan": "We chose this because of it would be easier to be building from previous pipeline for refinement",
+    "availability": "",
+    "service": "",
+    "supportMode": "team",
+    "role": "Playtest Organizer",
+    "board": {
+      "nodes": [
+        {
+          "id": "c8e09bfb-9d2b-4583-a34d-1cb65c9f9abc",
+          "kind": "box",
+          "x": 0,
+          "y": 56.4179821789358,
+          "w": 157.50000000000023,
+          "h": 69.48567708333417,
+          "text": "Goal: working project:Run a workingprogram that",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "7a18e79a-0023-45cb-b4a3-fbdd612baba2",
+          "kind": "box",
+          "x": 210,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: code + assets",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "b5882d77-3d39-4d99-a0c4-99b53a4a086b",
+          "kind": "box",
+          "x": 400,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Build: core interaction",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "21381e73-90d5-4556-bad3-ffc59e1fd8ba",
+          "kind": "box",
+          "x": 590,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Test: expected behavior",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "a54be9dc-5e66-4f94-837c-68027b2a754b",
+          "kind": "box",
+          "x": 780,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver: source + evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "c8e09bfb-9d2b-4583-a34d-1cb65c9f9abc",
+          "to": "7a18e79a-0023-45cb-b4a3-fbdd612baba2"
+        },
+        {
+          "from": "7a18e79a-0023-45cb-b4a3-fbdd612baba2",
+          "to": "b5882d77-3d39-4d99-a0c4-99b53a4a086b"
+        },
+        {
+          "from": "b5882d77-3d39-4d99-a0c4-99b53a4a086b",
+          "to": "21381e73-90d5-4556-bad3-ffc59e1fd8ba"
+        },
+        {
+          "from": "21381e73-90d5-4556-bad3-ffc59e1fd8ba",
+          "to": "a54be9dc-5e66-4f94-837c-68027b2a754b"
+        }
+      ],
+      "strokes": []
+    },
+    "personalBoard": {
+      "nodes": [
+        {
+          "id": "c8e09bfb-9d2b-4583-a34d-1cb65c9f9abc",
+          "kind": "box",
+          "x": 0,
+          "y": 56.4179821789358,
+          "w": 157.50000000000023,
+          "h": 69.48567708333417,
+          "text": "Goal: working project:Run a workingprogram that",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "7a18e79a-0023-45cb-b4a3-fbdd612baba2",
+          "kind": "box",
+          "x": 210,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: code + assets",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "b5882d77-3d39-4d99-a0c4-99b53a4a086b",
+          "kind": "box",
+          "x": 400,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Build: core interaction",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "21381e73-90d5-4556-bad3-ffc59e1fd8ba",
+          "kind": "box",
+          "x": 590,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Test: expected behavior",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "a54be9dc-5e66-4f94-837c-68027b2a754b",
+          "kind": "box",
+          "x": 780,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver: source + evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "c8e09bfb-9d2b-4583-a34d-1cb65c9f9abc",
+          "to": "7a18e79a-0023-45cb-b4a3-fbdd612baba2"
+        },
+        {
+          "from": "7a18e79a-0023-45cb-b4a3-fbdd612baba2",
+          "to": "b5882d77-3d39-4d99-a0c4-99b53a4a086b"
+        },
+        {
+          "from": "b5882d77-3d39-4d99-a0c4-99b53a4a086b",
+          "to": "21381e73-90d5-4556-bad3-ffc59e1fd8ba"
+        },
+        {
+          "from": "21381e73-90d5-4556-bad3-ffc59e1fd8ba",
+          "to": "a54be9dc-5e66-4f94-837c-68027b2a754b"
+        }
+      ],
+      "strokes": []
+    },
+    "huddle": {
+      "stage": 2,
+      "returned": true,
+      "goal": "A working 2D educational application where users can learn about the eight planets, explore planet information, answer interactive questions, and receive immediate feedback explaining their answers.",
+      "personal": "I understand that the project will teach users about the solar system through a connected learning process: presenting information, allowing users to answer questions, and providing feedback to reinforce what they learned. I will contribute by designing the interface, creating the planet information and quiz questions, programming the interactions in C#, and implementing features such as saved progress and planet searching.",
+      "questions": ""
+    },
+    "evidence": {},
+    "dailyDraft": {
+      "meeting": "CS110-2026-11-19",
+      "worked": "Today I worked on developing the story, the decision and planning, and the mission. Planned the gameplay mechanics, including player movement, sprinting, inventory, equipment, environmental interactions, and puzzles.\nOutlined the game's development pipeline, including required inputs, building, testing, and storyline/goals.",
+      "next": "Plan the different areas and their progression.\nIdentify the 3D assets and resources needed.\nBegin implementing the basic 3D environment, player movement, and camera controls.\nEstablish the first interactive objects and puzzle.",
+      "blocker": "",
+      "evidence": ""
+    },
+    "requirements": [
+      {
+        "id": "core",
+        "code": "R01",
+        "title": "Working project foundation",
+        "evidence": "Working source and build (60); authored program logic (35); meaningful tests (20); run guide and evidence map (20); individual explanation (15)."
+      },
+      {
+        "id": "save",
+        "code": "R02",
+        "title": "Save and restore progress",
+        "evidence": "Save meaningful state; close and reopen the program; demonstrate correct restoration and invalid-file handling."
+      },
+      {
+        "id": "release",
+        "code": "R19",
+        "title": "Public release on an approved platform",
+        "evidence": "Publish an accessible working build, versioned release notes and installation/run instructions on Steam or an approved equivalent. Platform acceptance alone earns no points."
+      },
+      {
+        "id": "tshirt",
+        "code": "R24",
+        "title": "Project T-shirt design + mockup",
+        "evidence": "Create an original graphic connected to your project in Canva or another design tool. Submit the editable source or export, a readable PNG and a shirt mockup, plus a short design explanation. No purchase or paid account is required."
+      },
+      {
+        "id": "project-mark",
+        "code": "R26",
+        "title": "Project logo or title treatment",
+        "evidence": "Design a project-specific logo or title mark. Include the editable source, a clean export, one in-context use and a short explanation. Use a separate artifact from the T-shirt graphic."
+      },
+      {
+        "id": "ai-promo",
+        "code": "R25",
+        "title": "AI-assisted promotional illustration",
+        "evidence": "Create a project-specific concept or promotional render. Save the tool name, prompt, selected output, your revisions and credits. Label concept artwork clearly; it is not evidence of working gameplay."
+      },
+      {
+        "id": "quick-card",
+        "code": "R27",
+        "title": "Illustrated player or user quick start",
+        "evidence": "Create a one-page illustrated controls or getting-started card for your actual project. Include the source/export and document one person trying its instructions. This is distinct from the required run guide."
+      },
+      {
+        "id": "external",
+        "code": "R13",
+        "title": "External playtest and revision",
+        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
+      },
+      {
+        "id": "modular",
+        "code": "R09",
+        "title": "Modular architecture",
+        "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
+      },
+      {
+        "id": "tests",
+        "code": "R10",
+        "title": "Automated regression tests",
+        "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
+      },
+      {
+        "id": "sales",
+        "code": "R20",
+        "title": "Front-facing HTML product page",
+        "evidence": "Create an original responsive product page with screenshots, accurate features, credits, accessibility and a working release/download link."
+      },
+      {
+        "id": "branch",
+        "code": "R03",
+        "title": "Branching story or mission state",
+        "evidence": "Demonstrate at least two meaningful outcomes, their conditions and a state-transition test."
+      },
+      {
+        "id": "settings",
+        "code": "R04",
+        "title": "Settings that persist",
+        "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
+      },
+      {
+        "id": "inventory",
+        "code": "R05",
+        "title": "Inventory or structured collection",
+        "evidence": "Add, remove and inspect structured items. Test limits and invalid actions."
+      }
+    ],
+    "tasks": [
+      {
+        "id": "35d520e6-f766-4a9b-af61-df2c1172a164",
+        "title": "Build main menu and navigation.",
+        "owner": "Paulina Ramirez",
+        "due": "2026-12-09T10:40",
+        "done": false,
+        "result": "",
+        "description": "Users can open the planet library, lessons, quiz, and settings.",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "a170d131-90f0-4f79-9c0f-7910039981df",
+        "title": "Create planet collection.Create planet collection",
+        "owner": "Paulina Ramirez",
+        "due": "2026-12-10T10:40",
+        "done": false,
+        "result": "",
+        "description": "Create planet collection. Users can view and select planets and read their basic facts.",
+        "nodeId": "",
+        "dependsOn": [
+          "35d520e6-f766-4a9b-af61-df2c1172a164"
+        ]
+      },
+      {
+        "id": "6e84dca9-5270-41a6-89fb-c33173416eca",
+        "title": "Build interactive lessons and quiz feedback.",
+        "owner": "Paulina Ramirez",
+        "due": "2026-12-12T10:40",
+        "done": false,
+        "result": "",
+        "description": "Users answer questions and receive explanations for correct and incorrect answers.",
+        "nodeId": "",
+        "dependsOn": [
+          "a170d131-90f0-4f79-9c0f-7910039981df",
+          "35d520e6-f766-4a9b-af61-df2c1172a164"
+        ]
+      },
+      {
+        "id": "14cdc83d-a92f-40da-bfb1-de548ca97708",
+        "title": "Add branching learning outcomes.",
+        "owner": "Paulina Ramirez",
+        "due": "2026-12-14T10:40",
+        "done": false,
+        "result": "",
+        "description": "Passing and not passing a quiz produce different outcomes.",
+        "nodeId": "",
+        "dependsOn": [
+          "6e84dca9-5270-41a6-89fb-c33173416eca"
+        ]
+      },
+      {
+        "id": "817aa562-cc10-4cf6-9a73-82e72094e85a",
+        "title": "Implement save and restore",
+        "owner": "Paulina Ramirez",
+        "due": "2026-12-15T10:40",
+        "done": false,
+        "result": "",
+        "description": "Quiz scores and discovered planets remain saved after reopening.",
+        "nodeId": "",
+        "dependsOn": [
+          "14cdc83d-a92f-40da-bfb1-de548ca97708",
+          "6e84dca9-5270-41a6-89fb-c33173416eca"
+        ]
+      },
+      {
+        "id": "69bc6f35-6177-469b-9ac5-68c8b7d73722",
+        "title": "Add search and filtering.",
+        "owner": "Paulina Ramirez",
+        "due": "2026-12-16T10:40",
+        "done": false,
+        "result": "",
+        "description": "Users can search planets and filter by planet type.",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "e3e4e984-583f-4f0f-8002-407c4150940a",
+        "title": "Add settings",
+        "owner": "Paulina Ramirez",
+        "due": "2026-12-17T10:40",
+        "done": false,
+        "result": "",
+        "description": "User preferences remain saved after restarting.",
+        "nodeId": "",
+        "dependsOn": [
+          "35d520e6-f766-4a9b-af61-df2c1172a164",
+          "6e84dca9-5270-41a6-89fb-c33173416eca",
+          "817aa562-cc10-4cf6-9a73-82e72094e85a",
+          "69bc6f35-6177-469b-9ac5-68c8b7d73722"
+        ]
+      },
+      {
+        "id": "a1ceed6b-1e7d-46fc-a645-d3fda1dd3528",
+        "title": "Improve accessibility.",
+        "owner": "Paulina Ramirez",
+        "due": "2026-12-18T10:40",
+        "done": false,
+        "result": "",
+        "description": "Keyboard navigation, readable text, and clear feedback work correctly.",
+        "nodeId": "",
+        "dependsOn": [
+          "e3e4e984-583f-4f0f-8002-407c4150940a",
+          "69bc6f35-6177-469b-9ac5-68c8b7d73722",
+          "817aa562-cc10-4cf6-9a73-82e72094e85a",
+          "14cdc83d-a92f-40da-bfb1-de548ca97708",
+          "6e84dca9-5270-41a6-89fb-c33173416eca",
+          "a170d131-90f0-4f79-9c0f-7910039981df",
+          "35d520e6-f766-4a9b-af61-df2c1172a164"
+        ]
+      },
+      {
+        "id": "c017382d-e324-4280-a4dc-c8f90b8be788",
+        "title": "Prepare final build and submission.",
+        "owner": "Paulina Ramirez",
+        "due": "2026-12-18T10:40",
+        "done": false,
+        "result": "",
+        "description": "Final project and required evidence are ready.",
+        "nodeId": "",
+        "dependsOn": [
+          "35d520e6-f766-4a9b-af61-df2c1172a164",
+          "a170d131-90f0-4f79-9c0f-7910039981df",
+          "6e84dca9-5270-41a6-89fb-c33173416eca",
+          "14cdc83d-a92f-40da-bfb1-de548ca97708",
+          "69bc6f35-6177-469b-9ac5-68c8b7d73722",
+          "817aa562-cc10-4cf6-9a73-82e72094e85a",
+          "e3e4e984-583f-4f0f-8002-407c4150940a",
+          "a1ceed6b-1e7d-46fc-a645-d3fda1dd3528"
+        ]
+      }
+    ],
+    "dailyNotes": []
+  },
+  "team": {
+    "name": "Gaterollers",
+    "mode": "team",
+    "project": "Gaterollers",
+    "projectRepo": "",
+    "members": [
+      {
+        "name": "Vinh Khang Nguyen Pham",
+        "role": "Team Lead"
+      },
+      {
+        "name": "Roman Calles",
+        "role": "Developer"
+      },
+      {
+        "name": "Luisa Ramirez",
+        "role": "Developer"
+      },
+      {
+        "name": "Kevin F",
+        "role": "Media director"
+      },
+      {
+        "name": "Pascual Ramirez",
+        "role": "Coordinator"
+      },
+      {
+        "name": "Paulina Ramirez",
+        "role": "Playtest Organizer"
+      }
+    ]
+  },
+  "sharedPlan": {
+    "goal": "Pilot Cat",
+    "plan": "We chose this because of it would be easier to be building from previous pipeline for refinement",
+    "board": {
+      "nodes": [
+        {
+          "id": "275aff90-6b35-4fad-b728-afbb4e32c209",
+          "kind": "box",
+          "x": 20,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Goal: working project",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "8bfe46e8-dff9-445a-949c-d33861ed5a42",
+          "kind": "box",
+          "x": 210,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: code + assets",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "c61d837d-01be-41c9-aef4-ae5f905f9be5",
+          "kind": "box",
+          "x": 400,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Build: core interaction",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "a8ea11a7-c709-4734-9c37-7f1644dc02ac",
+          "kind": "box",
+          "x": 590,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Test: expected behavior",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "c355e679-84ad-4b40-87f2-6a92299627d0",
+          "kind": "box",
+          "x": 780,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver: source + evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "275aff90-6b35-4fad-b728-afbb4e32c209",
+          "to": "8bfe46e8-dff9-445a-949c-d33861ed5a42"
+        },
+        {
+          "from": "8bfe46e8-dff9-445a-949c-d33861ed5a42",
+          "to": "c61d837d-01be-41c9-aef4-ae5f905f9be5"
+        },
+        {
+          "from": "c61d837d-01be-41c9-aef4-ae5f905f9be5",
+          "to": "a8ea11a7-c709-4734-9c37-7f1644dc02ac"
+        },
+        {
+          "from": "a8ea11a7-c709-4734-9c37-7f1644dc02ac",
+          "to": "c355e679-84ad-4b40-87f2-6a92299627d0"
+        }
+      ],
+      "strokes": []
+    },
+    "tasks": [
+      {
+        "id": "node-a8ea11a7-c709-4734-9c37-7f1644dc02ac",
+        "title": "World Story",
+        "owner": "Vinh Khang Nguyen Pham",
+        "due": "2026-11-18T23:59",
+        "done": false,
+        "result": "Character Dialogs",
+        "description": "Understanding of the world's story",
+        "nodeId": "a8ea11a7-c709-4734-9c37-7f1644dc02ac",
+        "dependsOn": []
+      },
+      {
+        "id": "node-c355e679-84ad-4b40-87f2-6a92299627d0",
+        "title": "Source + Evidence",
+        "owner": "Pascual Ramirez",
+        "due": "2026-11-18T23:59",
+        "done": false,
+        "result": "",
+        "description": "Repo organization and team task list off platform",
+        "nodeId": "c355e679-84ad-4b40-87f2-6a92299627d0",
+        "dependsOn": [
+          "node-a8ea11a7-c709-4734-9c37-7f1644dc02ac"
+        ]
+      },
+      {
+        "id": "609b996b-d62c-47bd-8a88-a56e209e4b85",
+        "title": "Project core/foundation",
+        "owner": "Roman Calles",
+        "due": "2026-11-18T23:59",
+        "done": false,
+        "result": "",
+        "description": "basic game mechanics",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "754c8ed2-a0b2-47c6-9eb6-abcc0448e707",
+        "title": "Project core/foundation",
+        "owner": "Luisa Ramirez",
+        "due": "2026-11-18T23:59",
+        "done": false,
+        "result": "",
+        "description": "basic game mechanics",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "a99a6e50-742e-4b02-8737-c295d1377d27",
+        "title": "PR Media materials",
+        "owner": "Kevin F",
+        "due": "2026-12-09T23:59",
+        "done": false,
+        "result": "",
+        "description": "Have promotional items:\nIllustrated promotion\nProject T shirt design mockup\nProject Logo + Title\nIllustrated User Quickstart",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "69fdeda5-6042-4a32-aa2a-ecdcedc94776",
+        "title": "Playable Prototype",
+        "owner": "Roman Calles",
+        "due": "2026-12-09T23:59",
+        "done": false,
+        "result": "",
+        "description": "A full playable prototype with dialogues, core gameplay, save and restore",
+        "nodeId": "",
+        "dependsOn": [
+          "609b996b-d62c-47bd-8a88-a56e209e4b85",
+          "754c8ed2-a0b2-47c6-9eb6-abcc0448e707"
+        ]
+      },
+      {
+        "id": "4f5c39e3-3bce-4e9a-8204-84ed8450b9b5",
+        "title": "Playable Prototype",
+        "owner": "Luisa Ramirez",
+        "due": "2026-12-09T23:59",
+        "done": false,
+        "result": "",
+        "description": "A full playable prototype with dialogues, core gameplay, save and restore",
+        "nodeId": "",
+        "dependsOn": [
+          "609b996b-d62c-47bd-8a88-a56e209e4b85",
+          "754c8ed2-a0b2-47c6-9eb6-abcc0448e707"
+        ]
+      },
+      {
+        "id": "aba50f89-f5a2-4f78-81a7-ae488d6c77bb",
+        "title": "External Playtest Coordination",
+        "owner": "Vinh Khang Nguyen Pham",
+        "due": "2026-12-11T23:59",
+        "done": false,
+        "result": "",
+        "description": "Full playtest and reports for refinement and improvement",
+        "nodeId": "",
+        "dependsOn": [
+          "69fdeda5-6042-4a32-aa2a-ecdcedc94776",
+          "4f5c39e3-3bce-4e9a-8204-84ed8450b9b5"
+        ]
+      },
+      {
+        "id": "3c588b94-5b5c-469b-9522-055052650d5c",
+        "title": "Itch.io page",
+        "owner": "Kevin F",
+        "due": "2026-12-14T23:59",
+        "done": false,
+        "result": "",
+        "description": "Draft Page, KEEP IT DRAFT PAGE UNTIL RELEASE",
+        "nodeId": "",
+        "dependsOn": [
+          "aba50f89-f5a2-4f78-81a7-ae488d6c77bb",
+          "4f5c39e3-3bce-4e9a-8204-84ed8450b9b5",
+          "69fdeda5-6042-4a32-aa2a-ecdcedc94776"
+        ]
+      },
+      {
+        "id": "5d1f7cae-8950-4f36-a7e2-401d6854d248",
+        "title": "Modular Architecture",
+        "owner": "Luisa Ramirez",
+        "due": "2026-12-14T23:59",
+        "done": false,
+        "result": "",
+        "description": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems.",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "d3469ae0-9377-4759-a712-0ced42b56741",
+        "title": "Automated Regression Tests",
+        "owner": "Roman Calles",
+        "due": "2026-12-14T23:59",
+        "done": false,
+        "result": "",
+        "description": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects.",
+        "nodeId": "",
+        "dependsOn": []
+      },
+      {
+        "id": "7b54f06c-4ad8-4ffe-b37d-ec6d312a6d73",
+        "title": "Release",
+        "owner": "Vinh Khang Nguyen Pham",
+        "due": "2026-12-18T23:59",
+        "done": false,
+        "result": "",
+        "description": "Releasing through the ADD/P2P platform",
+        "nodeId": "",
+        "dependsOn": [
+          "node-a8ea11a7-c709-4734-9c37-7f1644dc02ac",
+          "609b996b-d62c-47bd-8a88-a56e209e4b85",
+          "node-c355e679-84ad-4b40-87f2-6a92299627d0",
+          "754c8ed2-a0b2-47c6-9eb6-abcc0448e707",
+          "a99a6e50-742e-4b02-8737-c295d1377d27",
+          "69fdeda5-6042-4a32-aa2a-ecdcedc94776",
+          "4f5c39e3-3bce-4e9a-8204-84ed8450b9b5",
+          "aba50f89-f5a2-4f78-81a7-ae488d6c77bb",
+          "5d1f7cae-8950-4f36-a7e2-401d6854d248",
+          "d3469ae0-9377-4759-a712-0ced42b56741"
+        ]
+      },
+      {
+        "id": "758478c2-5fe6-4248-9ea6-0a8911347a53",
+        "title": "Public Release",
+        "owner": "Kevin F",
+        "due": "2026-12-18T23:59",
+        "done": false,
+        "result": "",
+        "description": "Publish Itch.io page",
+        "nodeId": "",
+        "dependsOn": [
+          "node-a8ea11a7-c709-4734-9c37-7f1644dc02ac",
+          "node-c355e679-84ad-4b40-87f2-6a92299627d0",
+          "609b996b-d62c-47bd-8a88-a56e209e4b85",
+          "754c8ed2-a0b2-47c6-9eb6-abcc0448e707",
+          "a99a6e50-742e-4b02-8737-c295d1377d27",
+          "69fdeda5-6042-4a32-aa2a-ecdcedc94776",
+          "4f5c39e3-3bce-4e9a-8204-84ed8450b9b5",
+          "aba50f89-f5a2-4f78-81a7-ae488d6c77bb",
+          "3c588b94-5b5c-469b-9522-055052650d5c",
+          "5d1f7cae-8950-4f36-a7e2-401d6854d248",
+          "d3469ae0-9377-4759-a712-0ced42b56741",
+          "7b54f06c-4ad8-4ffe-b37d-ec6d312a6d73"
+        ]
+      }
+    ]
+  },
+  "completedReports": []
+}
